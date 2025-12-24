@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jet Ski Martil | Location Jet Ski à Martil</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Jet Ski Martil - Location de jet ski à la plage de Martil. Sécurité, adrénaline et réservation rapide via WhatsApp.">
+  <meta name="keywords" content="Jet Ski Martil, location jet ski Maroc, jet ski Martil prix, كراء جيت سكي مرتيل">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0077be;
+      --secondary: #f39c12;
+      --dark: #222;
+      --light: #f4f4f4;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    body.rtl {
+      font-family: 'Cairo', sans-serif;
+      direction: rtl;
+      text-align: right;
+    }
+
+    header {
+      background: #fff;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+
+    .nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+    }
+
+    .lang-btn {
+      cursor: pointer;
+      background: var(--light);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+      url("https://images.unsplash.com/photo-1563861256086-5089d8aa04d7");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h1 { font-size: 2.8rem; }
+    .hero p { margin: 15px 0; font-size: 1.1rem; }
+
+    .btn {
+      background: var(--secondary);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+      display: inline-block;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 40px;
+      font-size: 2.3rem;
+    }
+
+    .prices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    }
+
+    .price {
+      font-size: 2rem;
+      color: var(--primary);
+      margin: 15px 0;
+      font-weight: bold;
+    }
+
+    footer {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+    }
+
+    /* WhatsApp fixed button */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      padding: 15px 18px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 5px 15px rgba(0,0,0,.3);
+      z-index: 2000;
+    }
+
+    body.rtl .whatsapp {
+      right: auto;
+      left: 20px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{font-size:2rem;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">JET SKI MARTIL</div>
+    <div>
+      <a href="#home" id="nav-home">Accueil</a>
+      <a href="#about" id="nav-about">À propos</a>
+      <a href="#prices" id="nav-prices">Tarifs</a>
+      <a href="#contact" id="nav-contact">Contact</a>
+    </div>
+    <div class="lang-btn" onclick="toggleLang()" id="lang-btn">🇲🇦 العربية</div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <h1 id="hero-title">Vivez l’Été à Pleine Vitesse à Martil</h1>
+  <p id="hero-sub">Location de Jet Ski – Sécurité & Adrénaline garanties</p>
+  <a class="btn" id="hero-cta"
+     href="https://wa.me/212707320293"
+     target="_blank">📅 Réserver via WhatsApp</a>
+</section>
+
+<section id="about">
+  <h2 id="about-title">Qui sommes-nous ?</h2>
+  <p id="about-text" style="text-align:center;max-width:800px;margin:auto;">
+    Jet Ski Martil est une équipe professionnelle spécialisée dans la location
+    de jet skis à la plage de Martil. Sécurité, plaisir et souvenirs garantis.
+  </p>
+</section>
+
+<section id="prices">
+  <h2 id="price-title">Nos Tarifs</h2>
+  <div class="prices">
+    <div class="card">
+      <h3 id="p1">Découverte</h3>
+      <p id="p1d">15 minutes</p>
+      <div class="price">300 DH</div>
+    </div>
+    <div class="card">
+      <h3 id="p2">Sensation</h3>
+      <p id="p2d">30 minutes</p>
+      <div class="price">500 DH</div>
+    </div>
+    <div class="card">
+      <h3 id="p3">Aventure</h3>
+      <p id="p3d">1 heure</p>
+      <div class="price">900 DH</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 id="contact-title">Contact & Réservation</h2>
+  <p id="contact-text" style="text-align:center;">
+    📍 Plage de Martil – Maroc<br>
+    📞 0707320293
+  </p>
+</section>
+
+<footer>
+  © 2025 Jet Ski Martil – Tous droits réservés
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/212707320293"
+   target="_blank">💬 WhatsApp</a>
+
+<script>
+let lang='fr';
+function toggleLang(){
+  lang = lang==='fr'?'ar':'fr';
+  document.body.className = lang==='ar'?'rtl':'';
+  document.getElementById('lang-btn').innerText = lang==='fr'?'🇲🇦 العربية':'🇫🇷 Français';
+
+  document.getElementById('hero-title').innerText =
+    lang==='fr'?'Vivez l’Été à Pleine Vitesse à Martil':'عش أجواء الصيف والمغامرة في مرتيل';
+
+  document.getElementById('hero-sub').innerText =
+    lang==='fr'?'Location de Jet Ski – Sécurité & Adrénaline garanties':'كراء الجيت سكي – متعة وأمان بلا حدود';
+
+  document.getElementById('hero-cta').innerText =
+    lang==='fr'?'📅 Réserver via WhatsApp':'📅 احجز الآن عبر الواتساب';
+
+  document.getElementById('about-title').innerText =
+    lang==='fr'?'Qui sommes-nous ?':'من نحن؟';
+
+  document.getElementById('about-text').innerText =
+    lang==='fr'
+    ?'Jet Ski Martil est une équipe professionnelle spécialisée dans la location de jet skis à la plage de Martil.'
+    :'نحن فريق محترف متخصص في كراء الدراجات المائية بشاطئ مرتيل.';
+
+  document.getElementById('price-title').innerText =
+    lang==='fr'?'Nos Tarifs':'الأسعار';
+
+  document.getElementById('contact-title').innerText =
+    lang==='fr'?'Contact & Réservation':'اتصل واحجز';
+}
+</script>
+
+</body>
+</html>
